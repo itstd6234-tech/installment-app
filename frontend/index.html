@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>منظومة البيع بالتقسيط</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>منظومة البيع بالتقسيط</h1>
+  <p id="message" role="status"></p>
+
+  <form id="login">
+    <label>اسم المستخدم <input name="username" required></label>
+    <label>كلمة المرور <input name="password" type="password" required></label>
+    <button>دخول</button>
+  </form>
+
+  <main id="app" hidden>
+    <h2>العملاء</h2>
+    <form id="customer">
+      <label>الاسم <input name="name" required></label>
+      <label>الهاتف <input name="phone" required></label>
+      <button>إضافة عميل</button>
+    </form>
+    <table><thead><tr><th>الاسم</th><th>الهاتف</th></tr></thead><tbody id="customers"></tbody></table>
+    <h2>المنتجات</h2>
+    <table><thead><tr><th>المنتج</th><th>السعر</th><th>الكمية</th></tr></thead><tbody id="products"></tbody></table>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
